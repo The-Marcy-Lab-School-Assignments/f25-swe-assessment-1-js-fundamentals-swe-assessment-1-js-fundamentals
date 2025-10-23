@@ -96,3 +96,7 @@ module.exports = {
   resetAllScores,
   getTopScorer,
 };
+
+/* first mistake: increaseScore() is using one = instead of ===, this will make the computer think its a declaration instead of a comparison
+second mistake: the loop in increaseScore() wont work because its checking for 5 keys instead of 4. It says if i<=players.length. so it will include all 4 then run the loop a 5th time
+third mistake: resetSingleScore() on line 52 isnt doing anything because the actual function is wrong. It declares score as 0 when it should be players.score to actually have any affect on the object we have*/
