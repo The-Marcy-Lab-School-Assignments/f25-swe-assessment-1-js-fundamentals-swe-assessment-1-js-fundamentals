@@ -62,7 +62,7 @@ const shoutEveryLetterForLoop = (str) => {
 
 const letterCaseCounts = (str) => {
   const tally = { lowercase: 0, uppercase: 0, neither: 0 };
-  for (let i = 0; i < str.length; i++) { //rearrange if statement
+  for (let i = 0; i < str.length; i++) {  //rearrange if statement
     if (str.charAt(i) === str.charAt(i).toLowerCase() && str.charAt(i) === str.charAt(i).toUpperCase()) {
       tally.neither++
     } else if (str.charAt(i) === str.charAt(i).toUpperCase()) {
