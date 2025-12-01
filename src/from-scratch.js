@@ -47,9 +47,11 @@ const loopFromOneUpToAnother = (firstNum, secondNum) => {
 const shoutEveryLetterForLoop = (str) => {
   let array = str.split("")
   let upper
-  for (let i = 0; i < array.length; i++) {
-    upper = array[i].toUpperCase()
-    console.log(`${upper}!`)
+  for (let i = 0; i < array.length; i++) { // Made it so there no space being log
+    if (!(str.charAt(i) === str.charAt(i).toLowerCase() && str.charAt(i) === str.charAt(i).toUpperCase())) {
+      upper = array[i].toUpperCase()
+      console.log(`${upper}!`)
+    }
   }
 };
 
@@ -58,19 +60,18 @@ const shoutEveryLetterForLoop = (str) => {
 // ============================================
 
 const letterCaseCounts = (str) => {
-  const array = []
   const tally = { lowercase: 0, uppercase: 0, neither: 0 };
   for (let i = 0; i < str.length; i++) {
-    let mark = str[i]
-    if (str.charAt(i) === str.charAt(i).toUpperCase()) {
+    let mark = str[i] // rearrange if statement
+    if (str.charAt(i) === str.charAt(i).toLowerCase() && str.charAt(i) === str.charAt(i).toUpperCase()) {
+      tally.neither++
+    } else if (str.charAt(i) === str.charAt(i).toUpperCase()) {
       tally.uppercase++
     } else if (str.charAt(i) === str.charAt(i).toLowerCase()) {
       tally.lowercase++
-    } else {
-      tally.neither++
     }
   }
-  console.log(tally)
+  return tally
 };
 
 // ============================================
