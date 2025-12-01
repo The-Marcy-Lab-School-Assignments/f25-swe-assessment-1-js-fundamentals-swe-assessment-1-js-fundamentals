@@ -52,11 +52,10 @@ const resetSingleScore = (player) => {
 
 const resetAllScores = () => {
   for (let i = 0; i < players.length; i++) {
-    let player = players[i];
-    resetSingleScore(player); //trying to use code out of order
+    const player = players[i];
+    resetSingleScore(player); // trying to use code out of order
   }
 };
-
 
 const getTopScorer = () => {
   let maxScore = -Infinity;

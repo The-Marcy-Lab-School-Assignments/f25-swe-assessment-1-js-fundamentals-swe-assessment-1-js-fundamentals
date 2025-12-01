@@ -15,7 +15,7 @@
 
 const petJudger = (petBreed, petName) => {
   if (typeof petBreed !== 'string' || typeof petName !== 'string') {
-    console.log("Missing information. Please provide a valid pet.")
+    console.log('Missing information. Please provide a valid pet.')
   } else if (petBreed === 'dog') {
     console.log(`I love dogs! ${petName} is so cute!`)
   } else if (petBreed === 'cat') {
@@ -34,10 +34,11 @@ const petJudger = (petBreed, petName) => {
 // ============================================
 
 const loopFromOneUpToAnother = (firstNum, secondNum) => {
-  for (let i = firstNum; i < secondNum; i++)
+  for (let i = firstNum; i < secondNum; i++) {
     if (i < secondNum) {
       console.log(i)
     }
+  }
 };
 
 // ============================================
@@ -45,7 +46,7 @@ const loopFromOneUpToAnother = (firstNum, secondNum) => {
 // ============================================
 
 const shoutEveryLetterForLoop = (str) => {
-  let array = str.split("")
+  const array = str.split('')
   let upper
   for (let i = 0; i < array.length; i++) { // Made it so there no space being log
     if (!(str.charAt(i) === str.charAt(i).toLowerCase() && str.charAt(i) === str.charAt(i).toUpperCase())) {
@@ -61,8 +62,7 @@ const shoutEveryLetterForLoop = (str) => {
 
 const letterCaseCounts = (str) => {
   const tally = { lowercase: 0, uppercase: 0, neither: 0 };
-  for (let i = 0; i < str.length; i++) {
-    let mark = str[i] // rearrange if statement
+  for (let i = 0; i < str.length; i++) { //rearrange if statement
     if (str.charAt(i) === str.charAt(i).toLowerCase() && str.charAt(i) === str.charAt(i).toUpperCase()) {
       tally.neither++
     } else if (str.charAt(i) === str.charAt(i).toUpperCase()) {
@@ -81,7 +81,7 @@ const letterCaseCounts = (str) => {
 const getNamesOfGreedyGnomes = (gnomes) => {
   const greedy = []
   for (let i = 0; i < gnomes.length; i++) {
-    let number = gnomes[i].stolenDecorations
+    const number = gnomes[i].stolenDecorations
     if (number.length > 1) {
       greedy.push(gnomes[i].name)
     }

@@ -34,7 +34,7 @@ const fixVariables = (temp) => {
 // It should NOT mutate the original array
 
 const doubleAllItemsPurely = (arr) => {
-  let newArr = []
+  const newArr = []
   for (let i = 0; i < arr.length; i++) {
     newArr.push(arr[i] * 2)
   }
