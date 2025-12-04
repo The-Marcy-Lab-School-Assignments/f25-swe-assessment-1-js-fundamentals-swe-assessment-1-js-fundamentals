@@ -14,13 +14,13 @@
 const fixVariables = (temp) => {
   let msg;
   if (temp < 30) {
-   msg = 'Pretty chilly.';
+    msg = 'Pretty chilly.';
   } else if (temp < 70) {
-   msg = 'Not bad.';
+    msg = 'Not bad.';
   } else if (temp < 100) {
-   msg = 'On the hot side.';
+    msg = 'On the hot side.';
   } else {
-   msg = 'I will die of heat.';
+    msg = 'I will die of heat.';
   }
   console.log(msg);
   console.log("And that's how I feel about the temp!");
@@ -34,12 +34,12 @@ const fixVariables = (temp) => {
 // It should NOT mutate the original array
 
 const doubleAllItemsPurely = (arr) => {
-  /*let doubledArr = [];
+  /* let doubledArr = [];
   for (let i = 0; i < arr.length; i++) {
     doubledArr.push(arr[i] * 2);
   }
-  return doubledArr;*/
-  return arr.map((item)=> item * 2) // quicker and easier to read
+  return doubledArr; */
+  return arr.map((item) => item * 2) // quicker and easier to read
 };
 
 // ============================================
@@ -48,12 +48,12 @@ const doubleAllItemsPurely = (arr) => {
 // This function should take in an array of numbers and return the sum of all the numbers
 
 const sumArray = (nums) => {
-  /*let sum = 0;
+  /* let sum = 0;
   for (let i = 0; i < nums.length; i++) {
     sum += nums[i];
   }
-  return sum;*/
-  return nums.reduce((accumalator, currentValue)=> accumalator + currentValue, 0) // easier to read and quicker
+  return sum; */
+  return nums.reduce((accumalator, currentValue) => accumalator + currentValue, 0) // easier to read and quicker
 };
 
 // ============================================
