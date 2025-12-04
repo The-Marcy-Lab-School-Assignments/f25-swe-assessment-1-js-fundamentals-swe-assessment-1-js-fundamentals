@@ -11,26 +11,33 @@ Write your responses directly in this file. Follow markdown formatting guideline
 This code would produce a reference error because we're trying to
 console.log something from outside the if else statement while the variable is inside the if else statement
 
+The code would produce a reference error because we're attempting to print unreachable code. The varibale was defined inside of the if else statement while we're trying to print it from outside of the block scope.
+
 ### Question 2
 
 This code logs "Michael Jordan" because we're changing the value in name to Michael Jordan
 
+The code will log "Michael Jordan" because `bestPlayer` holds the reference to "Michael Jordan" and we're passing that reference on to `theGOAT` when we assign it to `bestPlayer`
+
 ### Question 3
 
-This code will log both "Paul is the hardest working person in the room." and "Laisha is also the hardest working person in the room" because on line 292 we're accessing the theHustler variable in the global scope meanwhile the function shoutOut is using it in the function scope.
+This code will log both "Paul is the hardest working person in the room." and "Laisha is also the hardest working person in the room" because on line 292 we're accessing the theHustler variable in the global scope meanwhile the function `shoutOut` is using it in the function **scope**.
 
 ### Question 4
 
-Rest parameters allow for the use of as many arguments as you want. You can use a rest parameter when your intent is to accept multiple arguments such as the sum of a bunch of numbers, or the names of multiple people. This can also be used to store data in an array as the rest parameter itself is an array.
+Rest parameters allow for the use of as many arguments as you want. You can use a rest parameter when you don't know how many `arguments` are going to be passed. This can also be used to create a copy of an array.
 
 To turn a parameter into a rest parameter you would need to add ... as a parameter here's an example below:
+
+```js
 const sum = (...nums) => (
 return ...nums + ...nums
 )
+```
 
 ### Question 5
 
-Scope is where the program sees the code, and it runs and doesnt run certain code based on what scope a line of code lies in. Scope is kind of like trying to go backstage at a concert without actually having a backstage pass, you see its there but because its outside of your reach can't go in. Question 3 is a good example of using scope:
+`Scope` is where the program sees the code, and it runs and doesnt run certain code based on what `scope` a line of code lies in. `Scope` is kind of like trying to go backstage at a concert without actually having a backstage pass, you see its there but because its outside of your reach can't go in. Question 3 is a good example of using `scope`:
 
 ```javascript
 const theHustler = "Laisha";

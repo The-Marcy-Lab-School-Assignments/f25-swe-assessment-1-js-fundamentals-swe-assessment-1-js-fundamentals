@@ -15,7 +15,7 @@
 
 const petJudger = (petBreed, petName) => {
   // Your code here
-  if(petBreed || petName === undefined){
+  if(petBreed === undefined || petName === undefined){ // didn't check for both petBreed AND petName
     console.log("Missing information. Please provide a valid pet.")
   } else if(petBreed === 'dog'){
     console.log(`I love dogs! ${petName} is so cute!`)
@@ -25,7 +25,7 @@ const petJudger = (petBreed, petName) => {
     console.log(`Who doesn't love a good turtle? ${petName} is the tops.`)
   } else if(petBreed === 'snake'){
     console.log(`Not a fan, please take ${petName} and leave.`)
-  } else console.log(`What an... interesting pet.`)
+  } else console.log(`What an...interesting pet.`) // fixed typo
 };
 
 // ============================================
